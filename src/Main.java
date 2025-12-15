@@ -15,7 +15,7 @@ public class Main {
 
         long seq = sequentialSum(arr);
 
-        ForkJoinPool pool = new ForkJoinPool(); // можна ForkJoinPool.commonPool()
+        ForkJoinPool pool = new ForkJoinPool();
         long forkJoinSum = pool.invoke(new SumTask(arr, 0, arr.length));
 
         System.out.println("Sequential sum  = " + seq);
